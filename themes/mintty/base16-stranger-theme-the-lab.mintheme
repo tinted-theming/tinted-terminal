@@ -1,0 +1,27 @@
+# Stranger Theme The Lab theme for Mintty
+# Scheme Author: Stranger Theme (https://github.com/stranger-theme/stranger-theme)
+# Scheme System: base16
+# Template Author: Tinted Terminal (https://github.com/tinted-theming/tinted-terminal)
+
+# The 16 color palette
+Black       = #1a1d26
+Red         = #ff4136
+Green       = #2ecc40
+Yellow      = #ffdc00
+Blue        = #b10dc9
+Magenta     = #7fdbff
+Cyan        = #39cccc
+White       = #e0e5ec
+BoldBlack   = #73879c
+BoldRed     = #ff4136
+BoldGreen   = #2ecc40
+BoldYellow  = #ffdc00
+BoldBlue    = #b10dc9
+BoldMagenta = #7fdbff
+BoldCyan    = #39cccc
+BoldWhite   = #ffffff
+
+# Background & foreground colors
+BackgroundColour = #1a1d26
+ForegroundColour = #e0e5ec
+CursorColour     = #e0e5ec

@@ -1,0 +1,10 @@
+# Scheme name: Stranger Theme Dimension X
+# Scheme author: Stranger Theme (https://github.com/stranger-theme/stranger-theme)
+# Template author: Tinted Theming (https://github.com/tinted-theming/tinted-xfce-terminal)
+[Scheme]
+Name=base24-stranger-theme-dimension-x
+ColorForeground=#e8d5d5
+ColorBackground=#1e1a1a
+ColorCursor=#e8d5d5
+ColorBoldIsBright=FALSE
+ColorPalette=#1e1a1a;#ff55aa;#8b7355;#bca89f;#c678dd;#e06c75;#d19a66;#e8d5d5;#9a7c7c;#ff73c8;#a99173;#dac6bd;#e496fb;#fe8a93;#efb884;#ffffff
