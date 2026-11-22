@@ -17,16 +17,16 @@
     <value name="ColorTable01" type="dword" data="003641ff"/> <!-- base08 - Red -->
     <value name="ColorTable02" type="dword" data="0040cc2e"/> <!-- base0B - Green -->
     <value name="ColorTable03" type="dword" data="0000dcff"/> <!-- base0A - Yellow -->
-    <value name="ColorTable04" type="dword" data="00c90db1"/> <!-- base0D - Blue -->
-    <value name="ColorTable05" type="dword" data="00ffdb7f"/> <!-- base0E - Magenta -->
+    <value name="ColorTable04" type="dword" data="00ffdb7f"/> <!-- base0D - Blue -->
+    <value name="ColorTable05" type="dword" data="00c90db1"/> <!-- base0E - Magenta -->
     <value name="ColorTable06" type="dword" data="00cccc39"/> <!-- base0C - Cyan -->
     <value name="ColorTable07" type="dword" data="00ece5e0"/> <!-- base05 - White -->
     <value name="ColorTable08" type="dword" data="009c8773"/> <!-- base03 - Bright Black -->
     <value name="ColorTable09" type="dword" data="00545fff"/> <!-- base12 - Bright Red -->
     <value name="ColorTable10" type="dword" data="005eea4c"/> <!-- base14 - Bright Green -->
     <value name="ColorTable11" type="dword" data="001efaff"/> <!-- base13 - Bright Yellow -->
-    <value name="ColorTable12" type="dword" data="00e72bcf"/> <!-- base16 - Bright Blue -->
-    <value name="ColorTable13" type="dword" data="00fff99d"/> <!-- base17 - Bright Magenta -->
+    <value name="ColorTable12" type="dword" data="00fff99d"/> <!-- base16 - Bright Blue -->
+    <value name="ColorTable13" type="dword" data="00e72bcf"/> <!-- base17 - Bright Magenta -->
     <value name="ColorTable14" type="dword" data="00eaea57"/> <!-- base15 - Bright Cyan -->
     <value name="ColorTable15" type="dword" data="00ffffff"/> <!-- base07 - Bright White -->
     <value name="ColorTable16" type="dword" data="001b85ff"/> <!-- base09 -->

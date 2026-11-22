@@ -14,20 +14,20 @@
     <value name="PopTextColorIdx" type="hex" data="07"/>
     <value name="PopBackColorIdx" type="hex" data="00"/>
     <value name="ColorTable00" type="dword" data="001a1a1e"/> <!-- base00 - Black -->
-    <value name="ColorTable01" type="dword" data="00aa55ff"/> <!-- base08 - Red -->
-    <value name="ColorTable02" type="dword" data="0055738b"/> <!-- base0B - Green -->
-    <value name="ColorTable03" type="dword" data="009fa8bc"/> <!-- base0A - Yellow -->
+    <value name="ColorTable01" type="dword" data="006b6bff"/> <!-- base08 - Red -->
+    <value name="ColorTable02" type="dword" data="007eae8f"/> <!-- base0B - Green -->
+    <value name="ColorTable03" type="dword" data="00669ad1"/> <!-- base0A - Yellow -->
     <value name="ColorTable04" type="dword" data="00dd78c6"/> <!-- base0D - Blue -->
-    <value name="ColorTable05" type="dword" data="00756ce0"/> <!-- base0E - Magenta -->
-    <value name="ColorTable06" type="dword" data="00669ad1"/> <!-- base0C - Cyan -->
+    <value name="ColorTable05" type="dword" data="00aa55ff"/> <!-- base0E - Magenta -->
+    <value name="ColorTable06" type="dword" data="00b0b57f"/> <!-- base0C - Cyan -->
     <value name="ColorTable07" type="dword" data="00d5d5e8"/> <!-- base05 - White -->
     <value name="ColorTable08" type="dword" data="007c7c9a"/> <!-- base03 - Bright Black -->
-    <value name="ColorTable09" type="dword" data="00c873ff"/> <!-- base12 - Bright Red -->
-    <value name="ColorTable10" type="dword" data="007391a9"/> <!-- base14 - Bright Green -->
-    <value name="ColorTable11" type="dword" data="00bdc6da"/> <!-- base13 - Bright Yellow -->
+    <value name="ColorTable09" type="dword" data="008989ff"/> <!-- base12 - Bright Red -->
+    <value name="ColorTable10" type="dword" data="009cccad"/> <!-- base14 - Bright Green -->
+    <value name="ColorTable11" type="dword" data="0084b8ef"/> <!-- base13 - Bright Yellow -->
     <value name="ColorTable12" type="dword" data="00fb96e4"/> <!-- base16 - Bright Blue -->
-    <value name="ColorTable13" type="dword" data="00938afe"/> <!-- base17 - Bright Magenta -->
-    <value name="ColorTable14" type="dword" data="0084b8ef"/> <!-- base15 - Bright Cyan -->
+    <value name="ColorTable13" type="dword" data="00c873ff"/> <!-- base17 - Bright Magenta -->
+    <value name="ColorTable14" type="dword" data="00ced39d"/> <!-- base15 - Bright Cyan -->
     <value name="ColorTable15" type="dword" data="00ffffff"/> <!-- base07 - Bright White -->
     <value name="ColorTable16" type="dword" data="006b6bff"/> <!-- base09 -->
     <value name="ColorTable17" type="dword" data="004343d7"/> <!-- base0F -->

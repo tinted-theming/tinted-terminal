@@ -18,8 +18,8 @@ ansi = [
   "#bf616a",
   "#a3be8c",
   "#ebcb8b",
+  "#81a1c1",
   "#b48ead",
-  "#d4a574",
   "#88c0d0",
   "#e8dcc8"
 ]
@@ -28,8 +28,8 @@ brights = [
   "#bf616a",
   "#a3be8c",
   "#ebcb8b",
+  "#81a1c1",
   "#b48ead",
-  "#d4a574",
   "#88c0d0",
   "#ffffff"
 ]

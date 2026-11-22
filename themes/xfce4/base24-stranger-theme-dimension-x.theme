@@ -7,4 +7,4 @@ ColorForeground=#e8d5d5
 ColorBackground=#1e1a1a
 ColorCursor=#e8d5d5
 ColorBoldIsBright=FALSE
-ColorPalette=#1e1a1a;#ff55aa;#8b7355;#bca89f;#c678dd;#e06c75;#d19a66;#e8d5d5;#9a7c7c;#ff73c8;#a99173;#dac6bd;#e496fb;#fe8a93;#efb884;#ffffff
+ColorPalette=#1e1a1a;#ff6b6b;#8fae7e;#d19a66;#c678dd;#ff55aa;#7fb5b0;#e8d5d5;#9a7c7c;#ff8989;#adcc9c;#efb884;#e496fb;#ff73c8;#9dd3ce;#ffffff

@@ -10,22 +10,22 @@ tell application "iTerm2"
 
         -- Set ANSI Colors
         set ANSI black color to {7710, 6682, 6682}
-        set ANSI red color to {65535, 21845, 43690}
-        set ANSI green color to {35723, 29555, 21845}
-        set ANSI yellow color to {48316, 43176, 40863}
+        set ANSI red color to {65535, 27499, 27499}
+        set ANSI green color to {36751, 44718, 32382}
+        set ANSI yellow color to {53713, 39578, 26214}
         set ANSI blue color to {50886, 30840, 56797}
-        set ANSI magenta color to {57568, 27756, 30069}
-        set ANSI cyan color to {53713, 39578, 26214}
+        set ANSI magenta color to {65535, 21845, 43690}
+        set ANSI cyan color to {32639, 46517, 45232}
         set ANSI white color to {59624, 54741, 54741}
 
         -- Set Bright ANSI Colors
         set ANSI bright black color to {39578, 31868, 31868}
-        set ANSI bright red color to {65535, 29555, 51400}
-        set ANSI bright green color to {43433, 37265, 29555}
-        set ANSI bright yellow color to {56026, 50886, 48573}
+        set ANSI bright red color to {65535, 35209, 35209}
+        set ANSI bright green color to {44461, 52428, 40092}
+        set ANSI bright yellow color to {61423, 47288, 33924}
         set ANSI bright blue color to {58596, 38550, 64507}
-        set ANSI bright magenta color to {65278, 35466, 37779}
-        set ANSI bright cyan color to {61423, 47288, 33924}
+        set ANSI bright magenta color to {65535, 29555, 51400}
+        set ANSI bright cyan color to {40349, 54227, 52942}
         set ANSI bright white color to {65535, 65535, 65535}
     end tell
 end tell

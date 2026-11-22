@@ -21,12 +21,12 @@ diff '--color=auto' -u -N st-0.9.3/config.def.h st-0.9.3-mod/config.def.h
 -	"cyan3",
 -	"gray90",
 +	[0] = "#1e1a1a",   /* black  */
-+	[1] = "#ff55aa",   /* red    */
-+	[2] = "#8b7355",   /* green  */
-+	[3] = "#bca89f",   /* yellow */
++	[1] = "#ff6b6b",   /* red    */
++	[2] = "#8fae7e",   /* green  */
++	[3] = "#d19a66",   /* yellow */
 +	[4] = "#c678dd",   /* blue   */
-+	[5] = "#e06c75",   /* magenta*/
-+	[6] = "#d19a66",   /* cyan   */
++	[5] = "#ff55aa",   /* magenta*/
++	[6] = "#7fb5b0",   /* cyan   */
 +	[7] = "#e8d5d5",   /* white  */
 
  	/* 8 bright colors */
@@ -39,12 +39,12 @@ diff '--color=auto' -u -N st-0.9.3/config.def.h st-0.9.3-mod/config.def.h
 -	"cyan",
 -	"white",
 +	[8] = "#9a7c7c",   /* black  */
-+	[9] = "#ff55aa",   /* red    */
-+	[10] = "#8b7355",  /* green  */
-+	[11] = "#bca89f",  /* yellow */
++	[9] = "#ff6b6b",   /* red    */
++	[10] = "#8fae7e",  /* green  */
++	[11] = "#d19a66",  /* yellow */
 +	[12] = "#c678dd",  /* blue   */
-+	[13] = "#e06c75",  /* magenta*/
-+	[14] = "#d19a66",  /* cyan   */
++	[13] = "#ff55aa",  /* magenta*/
++	[14] = "#7fb5b0",  /* cyan   */
 +	[15] = "#ffffff",  /* white  */
 
  	[255] = 0,

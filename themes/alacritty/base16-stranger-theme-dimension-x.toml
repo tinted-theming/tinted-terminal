@@ -14,23 +14,23 @@ cursor = '0xe8d5d5'
 # Normal colors
 [colors.normal]
 black = '0x1e1a1a'
-red = '0xff55aa'
-green = '0x8b7355'
-yellow = '0xbca89f'
+red = '0xff6b6b'
+green = '0x8fae7e'
+yellow = '0xd19a66'
 blue = '0xc678dd'
-magenta = '0xe06c75'
-cyan = '0xd19a66'
+magenta = '0xff55aa'
+cyan = '0x7fb5b0'
 white = '0xe8d5d5'
 
 # Bright colors
 [colors.bright]
 black = '0x9a7c7c'
-red = '0xff55aa'
-green = '0x8b7355'
-yellow = '0xbca89f'
+red = '0xff6b6b'
+green = '0x8fae7e'
+yellow = '0xd19a66'
 blue = '0xc678dd'
-magenta = '0xe06c75'
-cyan = '0xd19a66'
+magenta = '0xff55aa'
+cyan = '0x7fb5b0'
 white = '0xffffff'
 
 [[colors.indexed_colors]]

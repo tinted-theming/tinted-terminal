@@ -29,16 +29,16 @@ Color=255,220,0
 Color=255,220,0
 
 [Color4]
-Color=177,13,201
+Color=127,219,255
 
 [Color4Intense]
-Color=177,13,201
+Color=127,219,255
 
 [Color5]
-Color=127,219,255
+Color=177,13,201
 
 [Color5Intense]
-Color=127,219,255
+Color=177,13,201
 
 [Color6]
 Color=57,204,204

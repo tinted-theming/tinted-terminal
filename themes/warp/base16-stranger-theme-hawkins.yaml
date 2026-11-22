@@ -2,7 +2,7 @@
 # Color scheme: Stranger Theme Hawkins by Stranger Theme (https://github.com/stranger-theme/stranger-theme)
 
 name: Base16 Stranger Theme Hawkins
-accent: "#b48ead" # base0D
+accent: "#81a1c1" # base0D
 cursor: "#e8dcc8" # base05
 background: "#2c2218" # base00
 foreground: "#e8dcc8" # base05
@@ -15,8 +15,8 @@ terminal_colors:
     yellow: "#ebcb8b" # base0A
     green: "#a3be8c" # base0B
     cyan: "#88c0d0" # base0C
-    blue: "#b48ead" # base0D
-    magenta: "#d4a574" # base0E
+    blue: "#81a1c1" # base0D
+    magenta: "#b48ead" # base0E
     white: "#e8dcc8" # base05
 
   bright:
@@ -25,6 +25,6 @@ terminal_colors:
     yellow: "#ebcb8b" # base0A
     green: "#a3be8c" # base0B
     cyan: "#88c0d0" # base0C
-    blue: "#b48ead" # base0D
-    magenta: "#d4a574" # base0E
+    blue: "#81a1c1" # base0D
+    magenta: "#b48ead" # base0E
     white: "#ffffff" # base07

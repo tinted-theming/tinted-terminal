@@ -44,22 +44,22 @@ Color=255,220,0
 Color=255,250,30
 
 [Color4]
-Color=177,13,201
+Color=127,219,255
 
 [Color4Faint]
-Color=177,13,201
+Color=127,219,255
 
 [Color4Intense]
-Color=207,43,231
+Color=157,249,255
 
 [Color5]
-Color=127,219,255
+Color=177,13,201
 
 [Color5Faint]
-Color=127,219,255
+Color=177,13,201
 
 [Color5Intense]
-Color=157,249,255
+Color=207,43,231
 
 [Color6]
 Color=57,204,204

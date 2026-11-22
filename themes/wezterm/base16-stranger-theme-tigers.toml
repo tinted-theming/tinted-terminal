@@ -18,9 +18,9 @@ ansi = [
   "#cc6666",
   "#b5bd68",
   "#f0c674",
-  "#b294bb",
-  "#ff7f2a",
   "#81a2be",
+  "#b294bb",
+  "#8abeb7",
   "#f5f5f5"
 ]
 brights = [
@@ -28,9 +28,9 @@ brights = [
   "#cc6666",
   "#b5bd68",
   "#f0c674",
-  "#b294bb",
-  "#ff7f2a",
   "#81a2be",
+  "#b294bb",
+  "#8abeb7",
   "#ffffff"
 ]
 

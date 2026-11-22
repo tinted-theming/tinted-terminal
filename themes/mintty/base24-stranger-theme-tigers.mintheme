@@ -8,17 +8,17 @@ Black       = #181e18
 Red         = #cc6666
 Green       = #b5bd68
 Yellow      = #f0c674
-Blue        = #b294bb
-Magenta     = #ff7f2a
-Cyan        = #81a2be
+Blue        = #81a2be
+Magenta     = #b294bb
+Cyan        = #8abeb7
 White       = #f5f5f5
 BoldBlack   = #758975
 BoldRed     = #ea8484
 BoldGreen   = #d3db86
 BoldYellow  = #ffe492
-BoldBlue    = #d0b2d9
-BoldMagenta = #ff9d48
-BoldCyan    = #9fc0dc
+BoldBlue    = #9fc0dc
+BoldMagenta = #d0b2d9
+BoldCyan    = #a8dcd5
 BoldWhite   = #ffffff
 
 # Background & foreground colors

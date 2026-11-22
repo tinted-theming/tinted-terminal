@@ -17,17 +17,17 @@
     <value name="ColorTable01" type="dword" data="006666cc"/> <!-- base08 - Red -->
     <value name="ColorTable02" type="dword" data="0068bdb5"/> <!-- base0B - Green -->
     <value name="ColorTable03" type="dword" data="0074c6f0"/> <!-- base0A - Yellow -->
-    <value name="ColorTable04" type="dword" data="00bb94b2"/> <!-- base0D - Blue -->
-    <value name="ColorTable05" type="dword" data="002a7fff"/> <!-- base0E - Magenta -->
-    <value name="ColorTable06" type="dword" data="00bea281"/> <!-- base0C - Cyan -->
+    <value name="ColorTable04" type="dword" data="00bea281"/> <!-- base0D - Blue -->
+    <value name="ColorTable05" type="dword" data="00bb94b2"/> <!-- base0E - Magenta -->
+    <value name="ColorTable06" type="dword" data="00b7be8a"/> <!-- base0C - Cyan -->
     <value name="ColorTable07" type="dword" data="00f5f5f5"/> <!-- base05 - White -->
     <value name="ColorTable08" type="dword" data="00758975"/> <!-- base03 - Bright Black -->
     <value name="ColorTable09" type="dword" data="008484ea"/> <!-- base12 - Bright Red -->
     <value name="ColorTable10" type="dword" data="0086dbd3"/> <!-- base14 - Bright Green -->
     <value name="ColorTable11" type="dword" data="0092e4ff"/> <!-- base13 - Bright Yellow -->
-    <value name="ColorTable12" type="dword" data="00d9b2d0"/> <!-- base16 - Bright Blue -->
-    <value name="ColorTable13" type="dword" data="00489dff"/> <!-- base17 - Bright Magenta -->
-    <value name="ColorTable14" type="dword" data="00dcc09f"/> <!-- base15 - Bright Cyan -->
+    <value name="ColorTable12" type="dword" data="00dcc09f"/> <!-- base16 - Bright Blue -->
+    <value name="ColorTable13" type="dword" data="00d9b2d0"/> <!-- base17 - Bright Magenta -->
+    <value name="ColorTable14" type="dword" data="00d5dca8"/> <!-- base15 - Bright Cyan -->
     <value name="ColorTable15" type="dword" data="00ffffff"/> <!-- base07 - Bright White -->
     <value name="ColorTable16" type="dword" data="005f93de"/> <!-- base09 -->
     <value name="ColorTable17" type="dword" data="00376bb6"/> <!-- base0F -->

@@ -24,8 +24,8 @@ diff '--color=auto' -u -N st-0.9.3/config.def.h st-0.9.3-mod/config.def.h
 +	[1] = "#ff4136",   /* red    */
 +	[2] = "#2ecc40",   /* green  */
 +	[3] = "#ffdc00",   /* yellow */
-+	[4] = "#b10dc9",   /* blue   */
-+	[5] = "#7fdbff",   /* magenta*/
++	[4] = "#7fdbff",   /* blue   */
++	[5] = "#b10dc9",   /* magenta*/
 +	[6] = "#39cccc",   /* cyan   */
 +	[7] = "#e0e5ec",   /* white  */
 
@@ -42,8 +42,8 @@ diff '--color=auto' -u -N st-0.9.3/config.def.h st-0.9.3-mod/config.def.h
 +	[9] = "#ff5f54",   /* red    */
 +	[10] = "#4cea5e",  /* green  */
 +	[11] = "#fffa1e",  /* yellow */
-+	[12] = "#cf2be7",  /* blue   */
-+	[13] = "#9df9ff",  /* magenta*/
++	[12] = "#9df9ff",  /* blue   */
++	[13] = "#cf2be7",  /* magenta*/
 +	[14] = "#57eaea",  /* cyan   */
 +	[15] = "#ffffff",  /* white  */
 

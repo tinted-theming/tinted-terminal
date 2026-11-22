@@ -43,33 +43,33 @@ Windows Registry Editor Version 5.00
 
 ; ANSI Red
 ; 31m
-; base08 #ff55aa
-"Colour8"="255,85,170"
+; base08 #ff6b6b
+"Colour8"="255,107,107"
 
 ; ANSI Red Bright
 ; 1;31m
-; base08 #ff55aa
-"Colour9"="255,85,170"
+; base08 #ff6b6b
+"Colour9"="255,107,107"
 
 ; ANSI Green
 ; 32m
-; base0B #8b7355
-"Colour10"="139,115,85"
+; base0B #8fae7e
+"Colour10"="143,174,126"
 
 ; ANSI Green Bright
 ; 1;32m
-; base0B #8b7355
-"Colour11"="139,115,85"
+; base0B #8fae7e
+"Colour11"="143,174,126"
 
 ; ANSI Yellow
 ; 33m
-; base0A #bca89f
-"Colour12"="188,168,159"
+; base0A #d19a66
+"Colour12"="209,154,102"
 
 ; ANSI Yellow Bright
 ; 1;33m
-; base0A #bca89f
-"Colour13"="188,168,159"
+; base0A #d19a66
+"Colour13"="209,154,102"
 
 ; ANSI Blue
 ; 34m
@@ -83,23 +83,23 @@ Windows Registry Editor Version 5.00
 
 ; ANSI Magenta
 ; 35m
-; base0E #e06c75
-"Colour16"="224,108,117"
+; base0E #ff55aa
+"Colour16"="255,85,170"
 
 ; ANSI Magenta Bright
 ; 1;35m
-; base0E #e06c75
-"Colour17"="224,108,117"
+; base0E #ff55aa
+"Colour17"="255,85,170"
 
 ; ANSI Cyan
 ; 36m
-; base0C #d19a66
-"Colour18"="209,154,102"
+; base0C #7fb5b0
+"Colour18"="127,181,176"
 
 ; ANSI Cyan Bright
 ; 1;36m
-; base0C #d19a66
-"Colour19"="209,154,102"
+; base0C #7fb5b0
+"Colour19"="127,181,176"
 
 ; ANSI White
 ; 37m

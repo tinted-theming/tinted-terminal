@@ -29,16 +29,16 @@ palette = 0=#2c2218
 palette = 1=#bf616a
 palette = 2=#a3be8c
 palette = 3=#ebcb8b
-palette = 4=#b48ead
-palette = 5=#d4a574
+palette = 4=#81a1c1
+palette = 5=#b48ead
 palette = 6=#88c0d0
 palette = 7=#e8dcc8
 palette = 8=#9e8766
 palette = 9=#bf616a
 palette = 10=#a3be8c
 palette = 11=#ebcb8b
-palette = 12=#b48ead
-palette = 13=#d4a574
+palette = 12=#81a1c1
+palette = 13=#b48ead
 palette = 14=#88c0d0
 palette = 15=#ffffff
 palette = 16=#d08770
@@ -64,7 +64,7 @@ search-selected-foreground = #40362c
 # Set the ghost color to the lightest foreground:
 macos-icon-ghost-color = #ffffff
 # Replace the official icon's blue background with the designated bright blue color:
-macos-icon-screen-color = #b48ead
+macos-icon-screen-color = #81a1c1
 ]==]
 
 local me = assert(rex.call("server.whoami")).principal

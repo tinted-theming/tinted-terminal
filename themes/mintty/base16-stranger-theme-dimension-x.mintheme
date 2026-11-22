@@ -5,20 +5,20 @@
 
 # The 16 color palette
 Black       = #1e1a1a
-Red         = #ff55aa
-Green       = #8b7355
-Yellow      = #bca89f
+Red         = #ff6b6b
+Green       = #8fae7e
+Yellow      = #d19a66
 Blue        = #c678dd
-Magenta     = #e06c75
-Cyan        = #d19a66
+Magenta     = #ff55aa
+Cyan        = #7fb5b0
 White       = #e8d5d5
 BoldBlack   = #9a7c7c
-BoldRed     = #ff55aa
-BoldGreen   = #8b7355
-BoldYellow  = #bca89f
+BoldRed     = #ff6b6b
+BoldGreen   = #8fae7e
+BoldYellow  = #d19a66
 BoldBlue    = #c678dd
-BoldMagenta = #e06c75
-BoldCyan    = #d19a66
+BoldMagenta = #ff55aa
+BoldCyan    = #7fb5b0
 BoldWhite   = #ffffff
 
 # Background & foreground colors

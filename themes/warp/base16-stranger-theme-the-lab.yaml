@@ -2,7 +2,7 @@
 # Color scheme: Stranger Theme The Lab by Stranger Theme (https://github.com/stranger-theme/stranger-theme)
 
 name: Base16 Stranger Theme The Lab
-accent: "#b10dc9" # base0D
+accent: "#7fdbff" # base0D
 cursor: "#e0e5ec" # base05
 background: "#1a1d26" # base00
 foreground: "#e0e5ec" # base05
@@ -15,8 +15,8 @@ terminal_colors:
     yellow: "#ffdc00" # base0A
     green: "#2ecc40" # base0B
     cyan: "#39cccc" # base0C
-    blue: "#b10dc9" # base0D
-    magenta: "#7fdbff" # base0E
+    blue: "#7fdbff" # base0D
+    magenta: "#b10dc9" # base0E
     white: "#e0e5ec" # base05
 
   bright:
@@ -25,6 +25,6 @@ terminal_colors:
     yellow: "#ffdc00" # base0A
     green: "#2ecc40" # base0B
     cyan: "#39cccc" # base0C
-    blue: "#b10dc9" # base0D
-    magenta: "#7fdbff" # base0E
+    blue: "#7fdbff" # base0D
+    magenta: "#b10dc9" # base0E
     white: "#ffffff" # base07

@@ -73,23 +73,23 @@ Windows Registry Editor Version 5.00
 
 ; ANSI Blue
 ; 34m
-; base0D #b48ead
-"Colour14"="180,142,173"
+; base0D #81a1c1
+"Colour14"="129,161,193"
 
 ; ANSI Blue Bright
 ; 1;34m
-; base0D #b48ead
-"Colour15"="180,142,173"
+; base0D #81a1c1
+"Colour15"="129,161,193"
 
 ; ANSI Magenta
 ; 35m
-; base0E #d4a574
-"Colour16"="212,165,116"
+; base0E #b48ead
+"Colour16"="180,142,173"
 
 ; ANSI Magenta Bright
 ; 1;35m
-; base0E #d4a574
-"Colour17"="212,165,116"
+; base0E #b48ead
+"Colour17"="180,142,173"
 
 ; ANSI Cyan
 ; 36m
